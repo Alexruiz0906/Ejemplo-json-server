@@ -25,6 +25,7 @@ async function listarMascotas() {
         table.innerHTML += `
                         <tr>
                             <td>${mascota.id}</td>
+                            <td><img src="${mascota.img || "./img/perritoadopcion1-removebg.png"}" alt="${mascota.name}" width="48" height="48" class="rounded-circle" style="object-fit: cover;"></td>
                             <td>${mascota.name}</td>
                             <td>${mascota.genre}</td>
                             <td>${mascota.race}</td>
@@ -61,7 +62,7 @@ async function editarMascotas(id) {
     idEditando = id;
     edicion()
     inputs.forEach(input => {
-        input.value = datos[input.name]
+        input.value = datos[input.name] ?? ""
         
     });
     

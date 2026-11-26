@@ -1,4 +1,5 @@
 const API_URL = "http://localhost:3000/mascotas";
+//Funcion POST Almacenar mascota del form//
 async function store(mascota) {
     try {
         const res = await fetch(API_URL, {
@@ -17,6 +18,7 @@ async function store(mascota) {
         console.error("Error en POST:", error);
     }
 }
+//Funcion listar mascotas//
 async function index() {
     try {
         const res = await fetch(API_URL);
@@ -32,6 +34,7 @@ async function index() {
         return [];
     }
 }
+//Funcion eliminar mascota//
 async function deleteData(id) {
     try {
         const res = await fetch(`${API_URL}/${id}`, {
@@ -47,6 +50,7 @@ async function deleteData(id) {
         console.error("Error en DELETE:", error);
     }
 }
+//Funcion Actualizar mascota//
 async function update(id, mascota) {
     try {
         const res = await fetch(`${API_URL}/${id}`, {
@@ -66,6 +70,7 @@ async function update(id, mascota) {
         console.error("Error en PUT:", error);
     }
 }
+//Funcion para modificar una mascota especifica//
 async function ModificarMascota(id) {
     try {
         const res = await fetch(`${API_URL}/${id}`);

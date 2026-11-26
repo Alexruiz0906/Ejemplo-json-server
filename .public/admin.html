@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin | Huellitas de Primavera</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./css/base.css">
+</head>
+
+<body style="background-color: var(--fondo-general);">
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-dark" style="background-color: var(--fondo-secciones);">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="./index.html">
+                <img src="./img/logo_huellitas_de_primavera_sin_fondo.png" alt="Logo" height="40">
+                Panel de Administración
+            </a>
+            <a href="./index.html" class="btn btn-outline-light btn-sm">
+                <i class="bi bi-arrow-left"></i> Volver al inicio
+            </a>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <div class="row g-4">
+
+            <!-- FORMULARIO (CREATE / UPDATE) -->
+            <section class="col-lg-4">
+                <div class="card shadow-sm">
+                    <div class="card-header fw-semibold">
+                        <i class="bi bi-plus-circle"></i> Registrar mascota
+                    </div>
+                    <div class="card-body">
+                        <!-- admin.js usa: id="form-mascota", los "name" de cada input y id="btnSubmit" -->
+                        <form id="form-mascota">
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Nombre</label>
+                                <input type="text" class="form-control" id="name" name="name" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="genre" class="form-label">Género</label>
+                                <select class="form-select" id="genre" name="genre" required>
+                                    <option value="">Selecciona...</option>
+                                    <option value="Macho">Macho</option>
+                                    <option value="Hembra">Hembra</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="race" class="form-label">Raza</label>
+                                <input type="text" class="form-control" id="race" name="race" required>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-6 mb-3">
+                                    <label for="age" class="form-label">Edad (años)</label>
+                                    <input type="number" class="form-control" id="age" name="age" min="0" required>
+                                </div>
+                                <div class="col-6 mb-3">
+                                    <label for="size" class="form-label">Tamaño</label>
+                                    <select class="form-select" id="size" name="size" required>
+                                        <option value="">Selecciona...</option>
+                                        <option value="Pequeño">Pequeño</option>
+                                        <option value="Mediano">Mediano</option>
+                                        <option value="Grande">Grande</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="img" class="form-label">URL de la imagen</label>
+                                <input type="url" class="form-control" id="img" name="img"
+                                    placeholder="https://ejemplo.com/perrito.jpg">
+                                <div class="form-text">Opcional. Si la dejas vacía se usa una imagen por defecto.</div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="details" class="form-label">Detalles</label>
+                                <textarea class="form-control" id="details" name="details" rows="3"></textarea>
+                            </div>
+
+                            <button type="submit" id="btnSubmit" class="btn btn-primary w-100">SAVE</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TABLA (READ / DELETE) -->
+            <section class="col-lg-8">
+                <div class="card shadow-sm">
+                    <div class="card-header fw-semibold">
+                        <i class="bi bi-table"></i> Mascotas registradas
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="table-responsive">
+                            <table class="table table-striped table-hover align-middle mb-0">
+                                <thead class="table-dark">
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>Foto</th>
+                                        <th>Nombre</th>
+                                        <th>Género</th>
+                                        <th>Raza</th>
+                                        <th>Edad</th>
+                                        <th>Tamaño</th>
+                                        <th>Detalles</th>
+                                        <th>Acciones</th>
+                                    </tr>
+                                </thead>
+                                <!-- admin.js pinta las filas aquí -->
+                                <tbody id="tabla-mascotas"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- El orden importa: primero api.js (funciones fetch), luego admin.js (las usa) -->
+    <script src="./js/api.js"></script>
+    <script src="./js/admin.js"></script>
+</body>
+
+</html>

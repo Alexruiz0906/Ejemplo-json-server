@@ -1,4 +1,155 @@
 {
-  "mascotas": [],
+  "mascotas": [
+    {
+      "name": "Canela",
+      "genre": "Hembra",
+      "race": "Criolla",
+      "age": 4,
+      "size": "Mediano",
+      "img": "./img/perritoadopcion1-removebg.png",
+      "details": "Dulce y tranquila, le encanta que la acaricien.",
+      "id": "bV5H-ANvvTo"
+    },
+    {
+      "name": "Luna",
+      "genre": "Hembra",
+      "race": "Criolla",
+      "age": 1,
+      "size": "Pequeño",
+      "img": "./img/perritoadopcion2-removebg.png",
+      "details": "Juguetona y curiosa, ideal para familias activas.",
+      "id": "lFWJak2Soww"
+    },
+    {
+      "name": "Bruno",
+      "genre": "Macho",
+      "race": "Criollo",
+      "age": 8,
+      "size": "Mediano",
+      "img": "./img/perritoadopcion3-removebg.png",
+      "details": "Abuelito sereno, busca un hogar tranquilo.",
+      "id": "Gq7qyyjOBUo"
+    },
+    {
+      "name": "Tobías",
+      "genre": "Macho",
+      "race": "Cruce de Labrador",
+      "age": 3,
+      "size": "Grande",
+      "img": "./img/perritoadopcion4-removebg.png",
+      "details": "Siempre feliz, adora correr y jugar con pelotas.",
+      "id": "-LTbA01gkj8"
+    },
+    {
+      "name": "Negrita",
+      "genre": "Hembra",
+      "race": "Cruce de Labrador",
+      "age": 2,
+      "size": "Mediano",
+      "img": "./img/perritoadopcion5-removebg.png",
+      "details": "Tímida al inicio, muy leal cuando toma confianza.",
+      "id": "6jEkMx5c9Xs"
+    },
+    {
+      "name": "Coco",
+      "genre": "Macho",
+      "race": "Cruce de Labrador",
+      "age": 7,
+      "size": "Grande",
+      "img": "./img/perritoadopcion6-removebg.png",
+      "details": "Noble y sonriente, se lleva bien con otros perros.",
+      "id": "PCKV5I6ZM7w"
+    },
+    {
+      "name": "Rocky",
+      "genre": "Macho",
+      "race": "Cruce de Pitbull",
+      "age": 4,
+      "size": "Grande",
+      "img": "./img/perritoadopcion7-removebg.png",
+      "details": "Muy cariñoso y enérgico, necesita paseos diarios.",
+      "id": "5F9R2EidIao"
+    },
+    {
+      "name": "Miel",
+      "genre": "Hembra",
+      "race": "Criolla",
+      "age": 3,
+      "size": "Mediano",
+      "img": "./img/perritoadopcion8-removebg.png",
+      "details": "Calmada y sonriente, perfecta para apartamento.",
+      "id": "viqmPZu-Bfg"
+    },
+    {
+      "name": "Maya",
+      "genre": "Hembra",
+      "race": "Cruce de Pitbull",
+      "age": 6,
+      "size": "Grande",
+      "img": "./img/perritoadopcion9-removebg.png",
+      "details": "Alegre y sociable, ama a los niños.",
+      "id": "5atzHgP9E4U"
+    },
+    {
+      "name": "Pepe",
+      "genre": "Macho",
+      "race": "Criollo",
+      "age": 4,
+      "size": "Pequeño",
+      "img": "./img/perritoadopcion10-removebg.png",
+      "details": "Pequeño guardián, atento y muy fiel.",
+      "id": "jnEwaK7VrEw"
+    },
+    {
+      "name": "Aureliano",
+      "genre": "Macho",
+      "race": "Criollo",
+      "age": 1,
+      "size": "Mediano",
+      "img": "./img/perritoadopcion11.jpeg",
+      "details": "Cachorro lleno de energía y ganas de aprender.",
+      "id": "hs4_bydK0Vk"
+    },
+    {
+      "name": "Santi",
+      "genre": "Macho",
+      "race": "Criollo",
+      "age": 3,
+      "size": "Mediano",
+      "img": "./img/perritoadopcion12.webp",
+      "details": "Sociable y tranquilo, buen compañero de paseo.",
+      "id": "m42XR2UoOiw"
+    },
+    {
+      "name": "Chilena",
+      "genre": "Hembra",
+      "race": "Criolla",
+      "age": 2,
+      "size": "Mediano",
+      "img": "./img/perritoadopcion13.jpeg",
+      "details": "Orejas expresivas y carácter muy dulce.",
+      "id": "X2X5zsfDvlI"
+    },
+    {
+      "name": "Penalti",
+      "genre": "Macho",
+      "race": "Criollo",
+      "age": 2,
+      "size": "Mediano",
+      "img": "./img/perritoadopcion15.jpeg",
+      "details": "Futbolero de corazón, le encanta perseguir balones.",
+      "id": "etykVo0p2iQ"
+    },
+    {
+      "name": "Zayu",
+      "genre": "Hembra",
+      "race": "Criolla",
+      "age": 5,
+      "size": "Mediano",
+      "img": "./img/perritoadopcion14.jpeg",
+      "details": "Siempre sonriendo, se adapta f�cil a todo.",
+      "id": "eEbjzb4ywRg"
+    }
+  ],
   "$schema": "./node_modules/json-server/schema.json"
 }
